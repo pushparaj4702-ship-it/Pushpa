@@ -1,0 +1,3 @@
+chat gpt-review.yml
+- name: chat-gpt-code-review
+  uses: ARezaK/chat-gpt-code-review@v2
